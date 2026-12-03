@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b1938">
+  <meta name="description" content="Jogo educativo de pensamento computacional do 3º ano: cinco enigmas do Gato de Cheshire.">
+  <title>Enigmas do Gato de Cheshire | Aventura Computacional</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="shell">
+    <header class="topbar">
+      <a class="logo" href="#inicio" id="logo" aria-label="Voltar ao início">☾ <span>PAÍS DAS <b>MARAVILHAS</b></span></a>
+      <div class="pill" id="progressLabel">✦ 0 de 5 chaves</div>
+      <button class="sound-btn" id="soundBtn" type="button" aria-pressed="false" title="Ativar ou desativar sons">♫ Som: desligado</button>
+    </header>
+    <section class="hero" id="hero">
+      <span class="eyebrow">Uma aventura de pensamento computacional</span>
+      <div class="cat-portrait" aria-hidden="true"><span class="cat-ears">◆ ◆</span><span class="cat-face">😺</span><span class="cat-spark">✧ · ✦</span></div>
+      <h1>Os Enigmas do<br><em>Gato de Cheshire</em></h1>
+      <p>O Gato espalhou cinco chaves mágicas pela floresta! Ajude Alice a resolver os desafios, testar ideias e encontrar o Coelho Branco.</p>
+      <button id="startBtn" class="btn btn-primary btn-large">✨ Começar aventura <span aria-hidden="true">→</span></button>
+      <p class="mini">Para estudantes do 3º ano · Sem cadastro · Funciona offline</p>
+    </section>
+    <section class="game hidden" id="game" aria-live="polite">
+      <div class="game-top"><div><span class="eyebrow" id="chapter">CAPÍTULO 1 DE 5</span><h2 id="stageTitle"></h2></div><div class="score">⭐ <b id="scoreNum">0</b> pontos</div></div>
+      <div class="journey" id="journey" aria-label="Progresso de fases"></div>
+      <div class="layout"><div class="scene panel" id="scene"></div><aside class="side"><div class="panel mission"><div class="mission-head"><span id="stageIcon">🗝️</span><span>ENIGMA DO GATO</span></div><h3 id="missionTitle"></h3><p id="missionText"></p><div class="tip" id="tip">💡 <span id="tipText"></span></div><button class="btn btn-outline" type="button" id="hintBtn">🐾 Uma dica do Gato</button></div><div class="panel commands" id="controls"></div><div id="feedback" class="feedback hidden" role="status"></div></aside></div>
+      <div class="bottom-row"><button class="btn btn-quiet" id="homeBtn">← Voltar ao início</button><button class="btn btn-primary hidden" id="nextBtn">Próximo enigma →</button></div>
+    </section>
+    <section id="victory" class="victory hidden"><div class="trophy">🏆🐇</div><span class="eyebrow">PORTA ENCANTADA ABERTA!</span><h2>Você encontrou o Coelho Branco!</h2><p>Você pensou em etapas, criou comandos, tomou decisões, testou e melhorou soluções. Esse é o poder do pensamento computacional!</p><div class="award">🗝️ <strong>5 chaves conquistadas</strong><br>⭐ <span id="finalScore"></span> pontos</div><div class="reflection"><h3>Conversa final com a turma</h3><p>O que não funcionou na primeira tentativa? O que você mudou para melhorar?</p><textarea id="reflectionText" rows="3" placeholder="Escreva aqui a descoberta da equipe (opcional)..."></textarea></div><button class="btn btn-primary" id="againBtn">🔄 Jogar novamente</button></section>
+    <details class="teacher"><summary>📚 Espaço do professor — objetivos e ligação com o plano de aula</summary><p>Este jogo é um <strong>complemento digital</strong> da proposta de computação desplugada e prototipagem para o 3º ano (120 minutos). Ele não substitui a construção física com papelão, tampinhas e cartões de comandos.</p><ol><li><strong>Trilhas da floresta:</strong> criar e testar uma sequência de instruções.</li><li><strong>Chá do Chapeleiro:</strong> decompor um problema e planejar etapas.</li><li><strong>Jardim da Rainha:</strong> expressar uma condição “SE... ENTÃO...” e observar repetição.</li><li><strong>O sorriso que desaparece:</strong> depurar um algoritmo e desviar de obstáculos.</li><li><strong>Laboratório da Lagarta:</strong> testar um protótipo de labirinto, identificar falha e melhorar.</li></ol><p><strong>Habilidades do plano:</strong> EF03CO02 — criar e simular algoritmos com sequências e repetições simples com condição; EF03CO03 — aplicar decomposição para resolver problemas complexos. Para avaliação, observe a participação, justificativa das escolhas, elaboração de comandos e correção de falhas.</p></details>
+    <footer>Inspirado na obra <i>Alice no País das Maravilhas</i>, de Lewis Carroll · Atividade educativa autoral · Computação / 3º ano</footer>
+  </div>
+</body>
+</html>
